@@ -49,3 +49,10 @@ Fault Domains	= Physical Rack
 Update Domains	= Physical Host
 
 
+
+
+
+--------------------------------------------------------------
+
+
+
