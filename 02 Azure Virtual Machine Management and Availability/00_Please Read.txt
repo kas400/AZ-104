@@ -1,0 +1,51 @@
+Advanced Virtual Machine Management
+
+Scenario: Your company has Two application servers in Azure. You must manage their availability, configuration and maintenance.
+
+
+Requirements:
+Resource		Configuration
+Resource Group:		RG-AZ104-VM
+VM 01:			VM-APP01
+VM 02:			VM-APP02
+OS:			Windows Server
+Availability:		Availability Set
+Monitoring:		Boot Diagnostics
+Maintenance:		Auto-shutdown
+
+
+Tasks:
+1. Create a Resource Group.
+2. Deploy two virtual machines.
+3. Configure VM sizes.
+4. Configure Boot Diagnostics.
+5. Create and configure an Availability Set.
+6. Understand fault domains and update domains.
+7. Configure automatic shutdown.
+
+
+Expected output:
+- Two VMs deployed.
+- Availability Set configured.
+- Boot Diagnostics enabled.
+- Auto-shutdown configured.
+
+
+HOW I CONFIGURE
+
+1. RESOURCE GROUP	: RG-AZ104-VM			: South India
+2. PROXIMITY-PLACEMENT	: AZ104-VM-PROXIMITY-PLACEMENT	: South India
+3. AVAILABILITY-SET	: AZ104-VM-AVAILABILITY-SET	: South India
+4. VIRTUAL NETWORK	: VNET-AZ104-VM			: 192.168.0.0/16
+5. SUBNET		: SUBNET-AZ104-VM		: 192.168.10.0/24
+6. NSG			: NSG-AZ104-VM			: Associate subnet
+7. VIRTUAL MACHINE	: VM-APP01			:
+8. VIRTUAL MACHINE	: VM-APP02			:
+
+9.  Configure automatic shutdown.
+10. Configure Boot Diagnostics.
+
+Fault Domains	= Physical Rack
+Update Domains	= Physical Host
+
+
