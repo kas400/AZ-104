@@ -1,0 +1,35 @@
+Azure Infrastructure Deployment – VM, VNet, NSG and Storage
+
+Real-world scenario:
+
+You have joined an IT infrastructure team as an Azure Administrator.
+Your company wants to migrate a small application server from its on-premises environment to Microsoft Azure.
+
+Your responsibility is to create the infrastructure, configure networking, secure the virtual machine,
+deploy storage and verify connectivity.
+
+Project requirements
+
+Create the following resources:
+
+Resource	                            Required configuration
+Resource Group:                          RG-AZ104-PROD
+Region:                                  Central India
+Virtual Network:                          VNET-PROD
+VNet Address Space:	                     10.10.0.0/16
+Subnet:                                  	SUBNET-WEB
+Subnet Address:                          	10.10.1.0/24
+Network Security Group:                    	NSG-WEB
+Virtual Machine:                           	VM-WEB01
+OS:                                    	Windows (Windows Server 2025 Datacenter Azure Edition)
+VM Size:                              	Smallest suitable available size
+Public IP:                            	Dynamic or Static, as available
+Storage Account:                       	Unique globally available name
+Storage Container:                    	appdata
+
+Associate NSG with subnet
+    Rule        Port   Protocol	  Action
+Allow HTTP	    80	    TCP	      Allow
+Allow HTTPS	    443	    TCP	      Allow
+Allow RDP	      3389	  TCP	      Allow
+
