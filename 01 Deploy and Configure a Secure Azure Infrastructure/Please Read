@@ -31,5 +31,5 @@ Associate NSG with subnet
     Rule        Port   Protocol	  Action
 Allow HTTP	    80	    TCP	      Allow
 Allow HTTPS	    443	    TCP	      Allow
-Allow RDP	      3389	  TCP	      Allow
+Allow RDP	   3389     TCP	      Allow
 
