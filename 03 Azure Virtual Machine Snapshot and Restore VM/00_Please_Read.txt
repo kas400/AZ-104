@@ -1,8 +1,0 @@
-Azure Virtual Machine Snapshot and Restore VM
-
-Azure VM to Snapshot
-Snapshot to Image
-Image to OS-Disk 
-
-====================================================
-

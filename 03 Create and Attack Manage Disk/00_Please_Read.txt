@@ -1,0 +1,23 @@
+Requirements:
+
+Resource		Configuration
+Resource Group		RG-AZ104-VM
+VNet			Vnet-AZ104-VM		192.168.0.0/16
+Subnet			Subnet-AZ104-VM		192.168.1.0/24
+NSG			NSG-AZ104-VM		SUBNET
+PUBLIC ip		PIP-AZ104-VM
+VM			VM-01
+Manage Disk		MD-VM-01
+
+
+1. Create a Resource Group.
+2. Create VNet and Subnet
+3. Create NSG and Associate with Subnet
+2. Deploy virtual machines
+3. Resize a VM.
+4. Attach an additional managed disk.
+
+
+Expected output:
+- VMs deployed.
+- Additional disk attached.

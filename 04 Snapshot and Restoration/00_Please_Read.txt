@@ -1,0 +1,33 @@
+Requirements
+
+Resource		Configuration
+Resource Group		RG-AZ104-VM				Already Done
+VNet			Vnet-AZ104-VM		192.168.0.016	Already Done
+Subnet			Subnet-AZ104-VM		192.168.1.024	Already Done
+NSG			NSG-AZ104-VM		SUBNET		Already Done
+PUBLIC ip		PIP-AZ104-VM				Already Done
+VM			VM-01					Delete with OS-Disk
+Manage Disk		MD-VM-01				Already Done
+Snapshot		Snapshot-VM-01				Create
+Snapshot to Disk	OS-DISK-VM-01				Create
+Disk to VM		VM-01-RESTORED				Restored
+
+
+1. Create a Resource Group.
+2. Create VNet and Subnet
+3. Create NSG and Associate with Subnet
+2. Deploy virtual machines
+3. Resize a VM.
+4. Attach an additional managed disk.
+5. Create a VM snapshot.
+6. Restore a VM using the Snapshot.
+
+
+Expected output
+- VMs deployed.
+- Additional disk attached.
+- Snapshot created.
+- VM successfully restored.
+
+
+
