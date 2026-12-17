@@ -1,0 +1,37 @@
+Scenario: Your company has two departments operating in separate virtual networks. Both departments need secure communication.
+
+Requirements:
+Resource		Configuration
+VNet 01			VNET-HR – 10.20.0.0/16
+VNet 02			VNET-IT – 10.30.0.0/16
+Subnet 01		Subnet-HR - 10.20.10.0/24
+Subnet 02		Subnet-IT - 10.30.1.0/24
+NSG 01			NSG-HR
+NSG 02			NSG-IT
+PUBLIC IP 01		PIP-HR
+PUBLIC IP 02		PIP-IT
+VM 01			VM-HR
+VM 02			VM-IT
+
+
+Tasks:
+1. Create two Resource Groups or use one.
+2. Create two VNets.
+3. Create subnets.
+4. Deploy one VM in each VNet.
+5. Configure NSGs. (Associate with Subnet)
+	i.   Allow-RDP
+	ii.  Allow-ICMP
+	iii. Allow-ICMP From Windows Firewall Also (Both Windows Server)
+6. Create VNet Peering.
+7. Configure both directions of peering.
+8. Verify peering status.
+9. Test private IP connectivity.
+
+
+Expected output:
+- Two VNets deployed.
+- VNet Peering successfully established.
+- Both VNet peering states show Connected.
+- Private communication works when NSG and guest firewall rules permit it.
+
