@@ -1,0 +1,36 @@
+Scenario: Your company wants centralized cloud storage for documents, application files and backup data.
+
+Requirements:
+
+Resource			Configuration
+Storage Account			mystorage22333 (Globally Unique Name)
+Performance			Standard
+Replication			GRS
+Container 01			documents
+Container 02			backups
+File Share			companyfiles
+
+Tasks:
+1. Create a Storage Account.
+2. Configure replication.
+3. Create two Blob Containers.
+4. Upload sample documents.
+5. Configure private access.
+6. Configure Blob versioning.
+7. Enable soft delete.
+8. Explore Shared Access Signatures (SAS).
+9. Create a Storage Share.
+10. Create a storage snapshot where supported.
+11. Configure lifecycle management.
+12. Review storage access keys.
+13. Test file recovery.
+
+Expected output:
+- Storage Account deployed.
+- Blob Containers created.
+- Files uploaded successfully.
+- Private access configured.
+- Versioning and soft delete enabled.
+- File Share created.
+- Deleted file successfully recovered within the retention period.
+
