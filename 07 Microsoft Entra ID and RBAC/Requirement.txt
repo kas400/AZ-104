@@ -1,0 +1,31 @@
+Scenario: Your company has an HR department, IT department. Each department requires different Azure permissions.
+
+Requirements:
+Object			Name
+User 01			user.hr		user.hr@shamimitnationingmail.onmicrosoft.com
+User 02			user.it		user.it@shamimitnationingmail.onmicrosoft.com	
+Group 01		GRP-HR
+Group 02		GRP-IT
+
+
+Tasks:
+1. Open Microsoft Entra ID.
+2. Create two users.
+3. Create two security groups.
+4. Add users to respective groups.
+5. Explore Entra ID roles.
+6. Assign appropriate directory roles where authorized.
+7. Open a Resource Group.
+8. Assign Reader role to HR.
+9. Assign Contributor role to IT.
+10. Review role assignments.
+11. Test access using separate accounts.
+
+Expected output:
+- two users created.
+- two groups created.
+- Users assigned to groups.
+- RBAC permissions assigned.
+- HR user has Reader access.
+- IT user has Contributor access.
+
