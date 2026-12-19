@@ -1,0 +1,33 @@
+Your company wants to protect its Azure virtual machines against accidental deletion and data loss.
+
+Requirements:
+Resource			Configuration
+Resource Group			RG-AZ104-BACKUP
+VM				VM-BACKUP01
+Recovery Vault			RSV-AZ104
+Backup Policy			Daily
+Retention			Short-term test retention
+
+Tasks:
+1. Create a VM.
+2. Create a Recovery Services Vault.
+3. Configure backup redundancy.
+4. Enable VM backup.
+5. Configure backup policy.
+6. Perform an initial backup.
+7. Verify backup status.
+8. Create a file inside the VM.
+9. Delete the test file.
+10. Perform file-level recovery.
+11. Explore VM restore options.
+12. Review backup jobs.
+13. Configure backup alerts.
+14. Disable protection and clean up after testing.
+
+Expected output:
+- Recovery Services Vault deployed.
+- VM protection enabled.
+- Backup job completed successfully.
+- Recovery point available.
+- Deleted test file successfully recovered.
+
