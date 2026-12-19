@@ -2,9 +2,9 @@ Your company wants to protect its Azure virtual machines against accidental dele
 
 Requirements:
 Resource			Configuration
-Resource Group			RG-AZ104-BACKUP
-VM				VM-BACKUP01
-Recovery Vault			RSV-AZ104
+Resource Group			RG-BACKUP
+VM				VM-BACKUP
+Recovery Vault			vault245
 Backup Policy			Daily
 Retention			Short-term test retention
 
@@ -21,8 +21,7 @@ Tasks:
 10. Perform file-level recovery.
 11. Explore VM restore options.
 12. Review backup jobs.
-13. Configure backup alerts.
-14. Disable protection and clean up after testing.
+13. Disable protection and clean up after testing.
 
 Expected output:
 - Recovery Services Vault deployed.
