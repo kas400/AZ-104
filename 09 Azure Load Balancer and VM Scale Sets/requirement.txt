@@ -1,0 +1,33 @@
+
+Scenario: Your company operates a website and wants to distribute incoming traffic across multiple servers.
+
+
+Requirements:
+Resource		Configuration
+VNet			VNET-WEB
+Subnet			SUBNET-WEB
+Load Balancer		LB-WEB
+VM1			VM1-WEB
+VM2			VM2-WEB
+Backend			LB-WEB-BACKEND-POOL
+Health Probe		HTTP
+Rule			TCP 80
+
+Tasks:
+1. Create a VNet.
+2. Create a subnet.
+3. Create a Standard Load Balancer.
+4. Configure frontend IP.
+5. Configure backend pool.
+6. Create a health probe.
+7. Configure load-balancing rules.
+8. Deploy two VMs
+9. Deploy a sample web application.
+10. Verify application availability.
+11. Verify traffic distribution.
+
+Expected output:
+- Load Balancer deployed.
+- Two VM deployed.
+- Web application accessible through the load balancer.
+
