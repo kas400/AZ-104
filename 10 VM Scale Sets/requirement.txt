@@ -1,0 +1,27 @@
+Requirements:
+Resource		Configuration
+VNet			VNET-WEB
+Subnet			SUBNET-WEB
+Load Balancer		LB-WEB
+VMSS			VMSS-WEB
+Backend			Multiple VM instances
+Health Probe		HTTP
+Rule			TCP 80
+
+Tasks:
+1. Create a Vet.
+2. Create a subnet.
+3. Create a Standard Load Balancer.
+4. Configure frontend IP.
+5. Configure backend pool.
+6. Create a health probe.
+7. Configure load-balancing rules.
+8. Deploy a VM Scale Set.
+9. Configure instance count.
+10. Configure autoscaling rules.
+11. Test scale-out and scale-in.
+
+Expected output:
+- Load Balancer deployed.
+- VM Scale Set deployed.
+- Autoscaling configuration created.
