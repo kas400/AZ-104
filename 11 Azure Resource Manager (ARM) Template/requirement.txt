@@ -1,0 +1,32 @@
+Scenario: Your company wants a disaster recovery solution for its critical virtual machine.
+
+Requirements:
+- Primary region.
+- Secondary region.
+- Test virtual machine.
+- Recovery Services Vault.
+- Replication configuration.
+- Recovery plan.
+
+Tasks:
+1. Create a test VM.
+2. Create a Recovery Services Vault.
+3. Explore Site Recovery.
+4. Configure replication settings.
+5. Select target region.
+6. Configure target network.
+7. Enable replication.
+8. Monitor replication health.
+9. Create a recovery plan.
+10. Perform a test failover if supported and affordable.
+11. Validate the recovered environment.
+12. Clean up the test failover resources.
+13. Explore failback requirements.
+
+Expected output:
+- Replication configuration created.
+- Replication health monitored.
+- Recovery plan configured.
+- Test failover validated if successfully enabled.
+
+Note: Site Recovery can incur significant charges. Treat this as a credit-dependent advanced lab, not a guaranteed free exercise.
