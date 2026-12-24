@@ -19,6 +19,7 @@ Practical Number 09 Based on "Azure Load Balancer and Traffic Distribution"
 	d. Create a health probe.
   	e. Configure load-balancing rules.
 
+Note: Please Check Practical Number 09 Before this
 
 
 ======================================================================
@@ -72,26 +73,31 @@ LOAD BALANCER PUBLIC IP	: AUSTRALIA-EAST-LB-PIP
 
 
 TASK:
-1. Create Vnet and Subnet
-2. Create NSG and Associate with Subnet
-3. Create One VM
-4. Install Web Server (IIS) in VM
-5. Create and  Configure Load Balancer:
-  	a. Create a Standard Load Balancer.
-	b. Configure frontend IP.
-	c. Configure backend pool.
-	d. Create a health probe.
-  	e. Configure load-balancing rules.
-6. Test Web Server (IIS) using own Public IP
-7. Test Load balancer
+a. Create Vnet and Subnet
+b. Create NSG and Associate with Subnet
+c. Create One VM
+d. Install Web Server (IIS) in VM
+e. Create and  Configure Load Balancer:
+  	e1. Create a Standard Load Balancer.
+	e2. Configure frontend IP.
+	e3. Configure backend pool.
+	e4. Create a health probe.
+  	e5. Configure load-balancing rules.
+f. Test Web Server (IIS) using own Public IP
+g. Test Load balancer
 
 ======================================================================
 
-3. Create and Configure Traffic Manager
+3. Configure DNS name label of Load balancer public IP
+	a. Configure DNS name label under 1st Load Balancer Public IP : lbci.centralindia.cloudapp.azure.com
+	b. Configure DNS name label under 2nd Load Balancer Public IP: lbaust.australiaeast.cloudapp.azure.com
 
 ======================================================================
 
-4. Test Traffic Manager
-
+4. Create and Configure Traffic Manager
+	a. Create Endpoints of Both Load Balancer with Priority
+	b. Test Traffic Manager DNS Address (its open web pages from 1st priority Load Balancer)
+	c. Create Disaster scenario (Stop All VMs from 1st Priority Load balancer or Delete it)
+		now its open Web Pages from 2nd priority Load Balancer
 
 
