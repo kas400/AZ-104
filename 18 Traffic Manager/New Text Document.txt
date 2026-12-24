@@ -1,0 +1,97 @@
+Traffic Manager is a Global Service
+Traffic manager is a DNS Based Load balancer
+
+We already familiar with following in Practical Number 09 previous 
+Practical Number 09 Based on "Azure Load Balancer and Traffic Distribution" 
+
+01. How to Create Resource Group
+02. How to Create Virtual Network (Vnet) and Subnet
+03. How to Create NSG
+04. How to Associate NSG with Subnet
+05. How to Create Inbound Rule in NSG (Allow-RDP, Allow-ICMPv4, Allow-HTTP)
+06. How to create Public IP
+07. How to Create VM
+08. How to Install Web Server (IIS)
+09. How to Create and Configure Load Balancer
+	a. Create a Standard Load Balancer.
+	b. Configure frontend IP.
+	c. Configure backend pool.
+	d. Create a health probe.
+  	e. Configure load-balancing rules.
+
+
+
+======================================================================
+
+A. Create Two Resource Group
+	1. RG-IT-PROD		: Central India
+	2. RG-IT-AUST-EAST	: Australia East
+
+======================================================================
+
+1. RG-IT-PROD		: Central India
+
+Virtual Network		: VNET-IT-PROD		: 192.168.0.0/16
+SUBNET			: WEB-SUBNET-IT-PROD	: 192.168.0.0/24
+NSG			: WEB-SUBNET-NSG	: Associate with Subnet
+NSG Inbound Rules 	: Allow-RDP AND Allow-HTTP
+Public IP 1		: WEB-VM1-IT-PROD-PIP
+Public IP 2		: WEB-VM2-IT-PROD-PIP
+VM1			: WEB-VM1-IT-PROD
+VM2			: WEB-VM2-IT-PROD
+LOAD BALANCER		: LB-IT-PROD-CI
+LOAD BALANCER PUBLIC IP	: LB-IT-PROD-CI-PIP
+
+
+TASK:
+1. Create Vnet and Subnet
+2. Create NSG and Associate with Subnet
+3. Create Two VM
+4. Install Web Server (IIS) in Both VM
+5. Create and  Configure Load Balancer:
+  	a. Create a Standard Load Balancer.
+	b. Configure frontend IP.
+	c. Configure backend pool.
+	d. Create a health probe.
+  	e. Configure load-balancing rules.
+6. Test both Web Server (IIS) using own Public IP
+7. Test Load balancer
+
+======================================================================
+
+2. RG-IT-AUST-EAST	: Australia East
+
+Virtual Network		: VNET-IT-AUST-EAST	: 10.0.0.0/16
+SUBNET			: SUBNET-IT-AUST-EAST	: 10.0.0.0/24
+NSG			: VM-IT-AUST-EAST-NSG	: Associate with Subnet
+NSG Inbound Rules 	: Allow-RDP AND Allow-HTTP
+Public IP 		: VM-IT-AUST-EAST-PIP
+VM			: VM-IT-AUST-EAST
+LOAD BALANCER		: AUSTRALIA-EAST-LB
+LOAD BALANCER PUBLIC IP	: AUSTRALIA-EAST-LB-PIP
+
+
+TASK:
+1. Create Vnet and Subnet
+2. Create NSG and Associate with Subnet
+3. Create One VM
+4. Install Web Server (IIS) in VM
+5. Create and  Configure Load Balancer:
+  	a. Create a Standard Load Balancer.
+	b. Configure frontend IP.
+	c. Configure backend pool.
+	d. Create a health probe.
+  	e. Configure load-balancing rules.
+6. Test Web Server (IIS) using own Public IP
+7. Test Load balancer
+
+======================================================================
+
+3. Create and Configure Traffic Manager
+
+======================================================================
+
+4. Test Traffic Manager
+
+
+
