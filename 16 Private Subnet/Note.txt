@@ -1,0 +1,21 @@
+
+
+Resource Group 	: RG-IT-PROD
+Vnet		: VNET-IT-PROD		: 192.168.0.0/16
+Subnet 1	: WEB-SUBNET-IT-PROD	: 192.168.0.0/24
+Subnet 2	: DB-SUBNET-IT-PROD	: 192.168.1.0/24
+NSG 1		: WEB-SUBNET-NSG	: Associate With Subnet
+NSG 2		: DB-SUBNET-NSG		: Associate With Subnet
+Public IP 1	: WEB-VM-IT-PROD-PIP 
+Public IP 2	: DP-VM-IT-PROD-PIP
+
+1. Take RDP of Both VMs
+2. Check Internal Connectivity Between Both VMs
+3. Delete DB-VM Public IP
+4. Take RDP of DB-VM using Private IP
+	 i. Take RDP of WEB-VM using Public IP
+	ii. Take DB-VM's RDP from WEB-VM using Private IP
+5. Use internet on DB-VM using Any Browser
+6. Explore Free Dynamic Public IP Assign by Azure for Outbound Access
+7. Enable Private Subnet for Disconnecting DB-VM from Public Domain or Internet
+8. Again Try to Use internet on DB-VM using Any Browser (This Time Internet Not Work Because Private Subnet  is Enabled
