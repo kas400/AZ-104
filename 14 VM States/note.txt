@@ -1,0 +1,8 @@
+Status : Running		: System in Running Condition
+
+Status : Stopped		: System Stopped but CPU and Memory occupied by VM		: Charge for Everything
+
+Status : Stopped (deallocated)	: System Stopped and CPU and Memory unoccupied by VM	: No Charge for CPU and Memory
+
+
+In Azure, Stopped keeps the VM's compute hardware (CPU/RAM) reserved on a host—so you keep paying compute charges—whereas Stopped (deallocated) releases that hardware lease so VM compute billing stops.
