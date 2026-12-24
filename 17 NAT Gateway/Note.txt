@@ -1,0 +1,24 @@
+
+
+Resource Group 	: RG-IT-PROD
+Vnet		: VNET-IT-PROD		: 192.168.0.0/16
+Subnet 1	: WEB-SUBNET-IT-PROD	: 192.168.0.0/24	: 
+Subnet 2	: DB-SUBNET-IT-PROD	: 192.168.1.0/24 	: PRIVATE SUBNET
+NSG 1		: WEB-SUBNET-NSG	: Associate With Subnet
+NSG 2		: DB-SUBNET-NSG		: Associate With Subnet
+Public IP 1	: WEB-VM-IT-PROD-PIP 
+VM 1		: WEB-VM-IT-PROD	: WEB-VM-IT-PROD-PIP
+VM 2		: DB-VM-IT-PROD		: NO PUBLIC IP
+NAT GATEWAY	: NAT-GATEWAY-IT-PROD
+
+
+1. Take RDP of WEB-VM
+2. Take RDP of DB-VM using Private IP
+	 i. Take RDP of WEB-VM using Public IP
+	ii. Take DB-VM's RDP from WEB-VM using Private IP
+3. Use internet on DB-VM using Any Browser (Internet Not Work Because Private Subnet is Enabled)
+
+	A. DBA (Database Administrator) Requied Internet Access of DB Server
+
+4. Configure NAT Gateway for DBA Requiremet (Internet Access)
+5. Test internet connection using NAT Gateway Public IP 

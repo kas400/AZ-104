@@ -8,6 +8,9 @@ NSG 1		: WEB-SUBNET-NSG	: Associate With Subnet
 NSG 2		: DB-SUBNET-NSG		: Associate With Subnet
 Public IP 1	: WEB-VM-IT-PROD-PIP 
 Public IP 2	: DP-VM-IT-PROD-PIP
+VM 1		: WEB-VM-IT-PROD	: WEB-VM-IT-PROD-PIP
+VM 2		: DB-VM-IT-PROD		: DB-VM-IT-PROD-PIP
+
 
 1. Take RDP of Both VMs
 2. Check Internal Connectivity Between Both VMs
