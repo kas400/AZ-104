@@ -1,0 +1,3 @@
+1. Increase VM Size (With Data)			Required Down Time
+2. Increase OS Disk Size (With Data)		Required Down Time
+3. Increase DATA Disk Size (With Data)		Not Required Down Time
